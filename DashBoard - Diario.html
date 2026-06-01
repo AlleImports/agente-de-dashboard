@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AutoDash - Diario</title>
+  <style>
+    :root {
+      --bg: #f6f7f9;
+      --panel: #ffffff;
+      --text: #17202a;
+      --muted: #617080;
+      --line: #d9e0e7;
+      --risk: #b42318;
+      --risk-bg: #fff1f0;
+      --opp: #067647;
+      --opp-bg: #ecfdf3;
+      --blue: #2563eb;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+    }
+    header {
+      padding: 28px 32px 18px;
+      border-bottom: 1px solid var(--line);
+      background: #fff;
+    }
+    header h1 { margin: 0 0 8px; font-size: 28px; letter-spacing: 0; }
+    header p { margin: 0; color: var(--muted); font-size: 14px; }
+    main { max-width: 1220px; margin: 0 auto; padding: 24px; }
+    .grid { display: grid; gap: 16px; }
+    .kpis { grid-template-columns: repeat(5, minmax(0, 1fr)); }
+    .two { grid-template-columns: repeat(2, minmax(0, 1fr)); margin-top: 16px; }
+    .kpi, section, .insight {
+      background: var(--panel);
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      padding: 16px;
+    }
+    .kpi span, .tag { color: var(--muted); font-size: 12px; text-transform: uppercase; font-weight: 700; }
+    .kpi strong { display: block; margin-top: 10px; font-size: 26px; }
+    .kpi small { display: block; margin-top: 8px; color: var(--muted); }
+    h2 { margin: 0 0 14px; font-size: 18px; }
+    h3 { margin: 8px 0; font-size: 16px; }
+    p { line-height: 1.45; }
+    .insights { grid-template-columns: repeat(3, minmax(0, 1fr)); margin: 16px 0; }
+    .insight p { margin-bottom: 12px; color: #334155; }
+    .insight strong { color: #0f172a; font-size: 13px; }
+    .insight.risk { background: var(--risk-bg); border-color: #ffd0cb; }
+    .insight.risk .tag { color: var(--risk); }
+    .insight.opportunity { background: var(--opp-bg); border-color: #b7f0cc; }
+    .insight.opportunity .tag { color: var(--opp); }
+    svg { width: 100%; height: auto; display: block; }
+    .grid line, .grid { stroke: #e5eaf0; stroke-width: 1; }
+    .axis, .bar-label, .bar-value { fill: #64748b; font-size: 12px; }
+    .bar-value { fill: #1f2937; }
+    table { width: 100%; border-collapse: collapse; font-size: 14px; }
+    th, td { padding: 10px 8px; border-bottom: 1px solid var(--line); text-align: left; }
+    th { color: var(--muted); font-size: 12px; text-transform: uppercase; }
+    .empty { padding: 42px; color: var(--muted); text-align: center; }
+    footer { color: var(--muted); font-size: 12px; padding: 8px 0 28px; }
+    @media (max-width: 900px) {
+      main { padding: 16px; }
+      .kpis, .two, .insights { grid-template-columns: 1fr; }
+      header { padding: 22px 18px; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>AutoDash - Diario</h1>
+    <p>Gerado em 01/06/2026 14:43 a partir de: C:\Users\smart\Grupo Ale Imports\Comercial - Documentos\Comercial\Acompanhamento BI\CONTA 1 - Analise BI - Curva ABC.xlsx | C:\Users\smart\Grupo Ale Imports\Comercial - Documentos\Comercial\Acompanhamento BI\CONTA 2 - Analise BI - Curva ABC.xlsx</p>
+  </header>
+  <main>
+    <div class="grid kpis"><article class='kpi'><span>Faturamento bruto</span><strong>R$ 486.603,27</strong><small>Último período lançado</small></article><article class='kpi'><span>Faturamento líquido</span><strong>R$ 456.383,48</strong><small>Último período lançado</small></article><article class='kpi'><span>Vendas</span><strong>5.102</strong><small>Último período lançado</small></article><article class='kpi'><span>Ticket médio</span><strong>R$ 89,45</strong><small>Faturamento líquido / vendas</small></article><article class='kpi'><span>Margem contribuição</span><strong>31,1%</strong><small>Média ponderada por faturamento</small></article></div>
+    <div class="grid insights">
+        <article class="insight risk">
+          <div class="tag">Risco</div>
+          <h3>Faturamento recente em queda</h3>
+          <p>Os últimos 7 dias ficaram abaixo dos 7 dias anteriores no consolidado das contas.</p>
+          <strong>-44,4%</strong>
+        </article>
+        <article class="insight opportunity">
+          <div class="tag">Oportunidade</div>
+          <h3>Margem consolidada saudável</h3>
+          <p>A margem de contribuição consolidada está acima de 30% no último período mensal lançado.</p>
+          <strong>31,1%</strong>
+        </article>
+        <article class="insight risk">
+          <div class="tag">Risco</div>
+          <h3>Anúncios com margem baixa</h3>
+          <p>42 anúncios aparecem com margem abaixo de 15% nas abas de análise.</p>
+          <strong>Conta 1: MLB3689869036, Conta 1: MLB3185957085, Conta 1: MLB2672115479, Conta 1: MLB2722046522</strong>
+        </article>
+        <article class="insight risk">
+          <div class="tag">Risco</div>
+          <h3>Tráfego com baixa conversão</h3>
+          <p>20 anúncios têm visitas relevantes e conversão abaixo de 3%.</p>
+          <strong>Conta 1: MLB2672115479, Conta 1: MLB2790258849, Conta 1: MLB2672115479, Conta 1: MLB2722046522</strong>
+        </article></div>
+    <div class="grid two">
+      <section>
+        <h2>Faturamento diário consolidado</h2>
+        
+    <svg viewBox="0 0 740 220" role="img">
+      <line x1='24' x2='716' y1='24' y2='24' class='grid'/><line x1='24' x2='716' y1='110.0' y2='110.0' class='grid'/><line x1='24' x2='716' y1='196' y2='196' class='grid'/>
+      <polyline points="24.0,65.3 73.4,123.8 122.9,166.8 172.3,182.3 221.7,112.9 271.1,33.9 320.6,128.2 370.0,27.2 419.4,150.2 468.9,196.0 518.3,186.0 567.7,24.0 617.1,67.4 666.6,79.3 716.0,116.8" fill="none" stroke="#2563eb" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+      <g fill="#2563eb"><circle cx='24.0' cy='65.3' r='3.5'/><circle cx='73.4' cy='123.8' r='3.5'/><circle cx='122.9' cy='166.8' r='3.5'/><circle cx='172.3' cy='182.3' r='3.5'/><circle cx='221.7' cy='112.9' r='3.5'/><circle cx='271.1' cy='33.9' r='3.5'/><circle cx='320.6' cy='128.2' r='3.5'/><circle cx='370.0' cy='27.2' r='3.5'/><circle cx='419.4' cy='150.2' r='3.5'/><circle cx='468.9' cy='196.0' r='3.5'/><circle cx='518.3' cy='186.0' r='3.5'/><circle cx='567.7' cy='24.0' r='3.5'/><circle cx='617.1' cy='67.4' r='3.5'/><circle cx='666.6' cy='79.3' r='3.5'/><circle cx='716.0' cy='116.8' r='3.5'/></g>
+      <text x="24" y="216" class="axis">14/05/2026</text>
+      <text x="716" y="216" class="axis" text-anchor="end">28/05/2026</text>
+    </svg>
+      </section>
+      <section>
+        <h2>Comparativo recente</h2>
+        <table>
+          <thead><tr><th>Período</th><th>Faturamento</th><th>Vendas</th><th>Ticket médio</th><th>Margem</th></tr></thead>
+          <tbody><tr><td>Últimos 7 dias</td><td>R$ 29.368,12</td><td>261</td><td>R$ 112,52</td><td>56,5%</td></tr><tr><td>7 dias anteriores</td><td>R$ 52.818,48</td><td>457</td><td>R$ 115,58</td><td>35,0%</td></tr></tbody>
+        </table>
+      </section>
+    </div>
+    <section style="margin-top:16px">
+      <h2>Resumo por conta</h2>
+      <table>
+        <thead><tr><th>Conta</th><th>Último período</th><th>Fat. bruto</th><th>Fat. líquido</th><th>Vendas</th><th>Ticket médio</th><th>Margem</th><th>Abas lidas</th></tr></thead>
+        <tbody><tr><td>Conta 1</td><td>01/04/2026, 01/04/2026</td><td>R$ 304.651,69</td><td>R$ 285.861,90</td><td>3.533</td><td>R$ 80,91</td><td>31,9%</td><td>16</td></tr><tr><td>Conta 2</td><td>01/04/2026, 01/04/2026</td><td>R$ 181.951,58</td><td>R$ 170.521,58</td><td>1.569</td><td>R$ 108,68</td><td>29,7%</td><td>15</td></tr></tbody>
+      </table>
+    </section>
+    <footer>AutoDash diário: leitura das planilhas Conta 1 e Conta 2, consolidação dos principais KPIs e geração de insights.</footer>
+  </main>
+</body>
+</html>

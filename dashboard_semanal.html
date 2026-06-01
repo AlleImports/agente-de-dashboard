@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AutoDash - Semanal</title>
+  <style>
+    :root {
+      --bg: #f6f7f9;
+      --panel: #ffffff;
+      --text: #17202a;
+      --muted: #617080;
+      --line: #d9e0e7;
+      --blue: #2563eb;
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: Arial, Helvetica, sans-serif; background: var(--bg); color: var(--text); }
+    header { padding: 28px 32px 18px; border-bottom: 1px solid var(--line); background: #fff; }
+    header h1 { margin: 0 0 8px; font-size: 28px; }
+    header p { margin: 0; color: var(--muted); font-size: 14px; }
+    main { max-width: 1220px; margin: 0 auto; padding: 24px; }
+    .grid { display: grid; gap: 16px; }
+    .kpis { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+    .two { grid-template-columns: repeat(2, minmax(0, 1fr)); margin-top: 16px; }
+    .kpi, section, .insight { background: var(--panel); border: 1px solid var(--line); border-radius: 8px; padding: 16px; }
+    .kpi span, .insight span { color: var(--muted); font-size: 12px; text-transform: uppercase; font-weight: 700; }
+    .kpi strong { display: block; margin-top: 10px; font-size: 26px; }
+    .kpi small { display: block; margin-top: 8px; color: var(--muted); }
+    h2 { margin: 0 0 14px; font-size: 18px; }
+    .insights { grid-template-columns: repeat(3, minmax(0, 1fr)); margin: 16px 0; }
+    .insight p { margin: 8px 0; line-height: 1.45; }
+    .insight strong { font-size: 18px; }
+    svg { width: 100%; height: auto; display: block; }
+    .grid line, .grid { stroke: #e5eaf0; stroke-width: 1; }
+    .axis, .bar-label, .bar-value { fill: #64748b; font-size: 12px; }
+    table { width: 100%; border-collapse: collapse; font-size: 14px; }
+    th, td { padding: 10px 8px; border-bottom: 1px solid var(--line); text-align: left; }
+    th { color: var(--muted); font-size: 12px; text-transform: uppercase; }
+    .empty { padding: 42px; color: var(--muted); text-align: center; }
+    footer { color: var(--muted); font-size: 12px; padding: 8px 0 28px; }
+    @media (max-width: 900px) {
+      main { padding: 16px; }
+      .kpis, .two, .insights { grid-template-columns: 1fr; }
+      header { padding: 22px 18px; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>AutoDash - Semanal</h1>
+    <p>Resumo dos últimos 7 dias: 22/05 a 28/05 | Gerado em 01/06/2026 14:51</p>
+    <p>Fonte: C:\Users\smart\Grupo Ale Imports\Comercial - Documentos\Comercial\Acompanhamento BI\CONTA 1 - Analise BI - Curva ABC.xlsx</p>
+  </header>
+  <main>
+    <div class="grid kpis"><article class='kpi'><span>Faturamento</span><strong>R$ 75.089,38</strong><small>vs. 7 dias anteriores: -13,7%</small></article><article class='kpi'><span>Vendas</span><strong>688</strong><small>vs. 7 dias anteriores: -24,0%</small></article><article class='kpi'><span>Ticket médio</span><strong>R$ 109,14</strong><small>vs. 7 dias anteriores: +13,5%</small></article><article class='kpi'><span>Conversão</span><strong>4,6%</strong><small>vs. 7 dias anteriores: -18,7%</small></article><article class='kpi'><span>Visitas</span><strong>14.925</strong><small>vs. 7 dias anteriores: -6,5%</small></article><article class='kpi'><span>Margem</span><strong>39,9%</strong><small>vs. 7 dias anteriores: +20,4%</small></article></div>
+    <div class="grid insights"><article class='insight'><span>Atenção</span><p>Faturamento caiu contra os 7 dias anteriores</p><strong>-13,7%</strong></article><article class='insight'><span>Atenção</span><p>Conversão perdeu força na semana</p><strong>-18,7%</strong></article></div>
+    <div class="grid two">
+      <section>
+        <h2>Faturamento nos últimos 7 dias</h2>
+        
+    <svg viewBox="0 0 740 220" role="img">
+      <line x1='24' x2='716' y1='24' y2='24' class='grid'/><line x1='24' x2='716' y1='110.0' y2='110.0' class='grid'/><line x1='24' x2='716' y1='196' y2='196' class='grid'/>
+      <polyline points="24.0,142.2 139.3,174.7 254.7,196.0 370.0,81.4 485.3,111.2 600.7,24.0 716.0,77.3" fill="none" stroke="#2563eb" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+      <g fill="#2563eb"><circle cx='24.0' cy='142.2' r='3.5'/><circle cx='139.3' cy='174.7' r='3.5'/><circle cx='254.7' cy='196.0' r='3.5'/><circle cx='370.0' cy='81.4' r='3.5'/><circle cx='485.3' cy='111.2' r='3.5'/><circle cx='600.7' cy='24.0' r='3.5'/><circle cx='716.0' cy='77.3' r='3.5'/></g>
+      <text x="24" y="216" class="axis">22/05</text>
+      <text x="716" y="216" class="axis" text-anchor="end">28/05</text>
+    </svg>
+      </section>
+      <section>
+        <h2>Resumo por marketplace</h2>
+        <table>
+          <thead><tr><th>Marketplace</th><th>Faturamento</th><th>Vendas</th><th>Visitas</th><th>Conversão</th></tr></thead>
+          <tbody><tr><td>MERCADO LIVRE</td><td>R$ 68.589,00</td><td>633</td><td>11.340</td><td>5,6%</td></tr><tr><td>SHOPEE</td><td>R$ 6.500,38</td><td>55</td><td>3.585</td><td>1,5%</td></tr></tbody>
+        </table>
+      </section>
+    </div>
+    <section style="margin-top:16px">
+      <h2>Detalhe diário</h2>
+      <table>
+        <thead><tr><th>Dia</th><th>Faturamento</th><th>Vendas</th><th>Ticket médio</th><th>Visitas</th><th>Conversão</th></tr></thead>
+        <tbody><tr><td>22/05</td><td>R$ 9.181,42</td><td>117</td><td>R$ 78,47</td><td>2.297</td><td>5,1%</td></tr><tr><td>23/05</td><td>R$ 7.312,73</td><td>60</td><td>R$ 121,88</td><td>2.485</td><td>2,4%</td></tr><tr><td>24/05</td><td>R$ 6.090,95</td><td>66</td><td>R$ 92,29</td><td>1.983</td><td>3,3%</td></tr><tr><td>25/05</td><td>R$ 12.669,68</td><td>82</td><td>R$ 154,51</td><td>2.205</td><td>3,7%</td></tr><tr><td>26/05</td><td>R$ 10.958,74</td><td>97</td><td>R$ 112,98</td><td>2.088</td><td>4,6%</td></tr><tr><td>27/05</td><td>R$ 15.966,98</td><td>165</td><td>R$ 96,77</td><td>2.058</td><td>8,0%</td></tr><tr><td>28/05</td><td>R$ 12.908,88</td><td>101</td><td>R$ 127,81</td><td>1.809</td><td>5,6%</td></tr></tbody>
+      </table>
+    </section>
+    <footer>Arquivo fixo para envio semanal via Power Automate: dashboard_semanal.html</footer>
+  </main>
+</body>
+</html>
